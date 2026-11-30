@@ -11,8 +11,9 @@ and cross products on top of them.
 
 <img width="1279" height="601" alt="image" src="https://github.com/user-attachments/assets/efd042f6-1a83-4784-881a-ae027bc49525" />
 
-Try it yourself: https://nmiles2go.github.io/3DGVVIZ/
-                 https://www.rishikeshjaiswal.com/3d-geometric-vector-visualisation-tool
+## Try it yourself
+
+- [GitHub Pages version](https://nmiles2go.github.io/3DGVVIZ/)
 
 ## Quick start
 
