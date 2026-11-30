@@ -11,6 +11,8 @@ and cross products on top of them.
 
 <img width="1279" height="601" alt="image" src="https://github.com/user-attachments/assets/efd042f6-1a83-4784-881a-ae027bc49525" />
 
+Try it yourself: https://www.rishikeshjaiswal.com/3d-geometric-vector-visualisation-tool
+
 ## Quick start
 
 1. Open `vectors-ops.html`. It starts with vectors `a = (3, 1, 0)` and `b = (1, 2, 0)`, and `c = a + b`.
