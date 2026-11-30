@@ -13,7 +13,7 @@ and cross products on top of them.
 
 ## Try it yourself
 
-- [GitHub Pages version](https://nmiles2go.github.io/3DGVVIZ/)
+- https://nmiles2go.github.io/3DGVVIZ/
 
 ## Quick start
 
